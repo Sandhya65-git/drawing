@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Drawing / Sketch Pad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🎨 Advanced Drawing / Sketch Pad</h2>
+
+    <div class="tools">
+        <input type="color" id="colorPicker" title="Brush Color">
+        <input type="range" id="brushSize" min="1" max="30" value="5" title="Brush Size">
+
+        <button onclick="useEraser()">Eraser</button>
+        <button onclick="clearCanvas()">Clear</button>
+        <button onclick="undo()">Undo</button>
+        <button onclick="redo()">Redo</button>
+        <button onclick="downloadImage()">Download</button>
+
+        <select id="shapeSelector" title="Select Shape">
+            <option value="free">Free Draw</option>
+            <option value="line">Line</option>
+            <option value="rectangle">Rectangle</option>
+            <option value="circle">Circle</option>
+        </select>
+
+        <button onclick="toggleTheme()">Dark / Light Mode</button>
+        <input type="file" id="bgUpload" accept="image/*">
+    </div>
+
+    <canvas id="canvas"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

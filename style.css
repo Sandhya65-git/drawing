@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.tools {
+    margin-bottom: 10px;
+}
+
+.tools input, .tools button, .tools select {
+    margin: 5px;
+}
+
+canvas {
+    border: 2px solid black;
+    cursor: crosshair;
+}
+
+/* Dark Mode */
+.light {
+    background: rgba(255,255,255,0.9);
+    color: black;
+}
+
+.light button, .light select, .light input {
+    background: black;
+    color: white;
+}
